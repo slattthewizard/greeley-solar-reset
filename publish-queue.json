@@ -156,7 +156,8 @@
   },
   {
     "draft": "drafts/solar-installer-out-of-business-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-01T05:18:27.592226Z"
   },
   {
     "draft": "drafts/does-detach-reset-void-solar-warranty-2026-11-23.md",

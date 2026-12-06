@@ -181,7 +181,8 @@
   },
   {
     "draft": "drafts/wind-damage-solar-panels-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-06T22:10:19.632949Z"
   },
   {
     "draft": "drafts/solar-panel-hail-rating-2026-11-23.md",

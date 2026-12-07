@@ -53,7 +53,7 @@ A detach and reset is more invasive than people think. Every panel comes off, ev
 
 **A panel got cracked in handling.** Panels can take a hit during removal, storage, or reinstall and still look fine from the ground. Internal micro cracks cut output slowly and unevenly. If your reset happened because of hail, some of that damage may predate the reinstall entirely. Our post on [micro cracks in hail-damaged solar panels](/blog/solar-panel-micro-cracks-hail/) goes deep on how invisible damage shows up in production data.
 
-Mark in Evans is a good example of the string problem. His 24-panel system went back up after a reroof last fall, and his monitoring showed production down about 30 percent against the prior year. When we opened it up, one string of 8 panels had a connector that was never fully seated behind the array. Twenty minutes of work, zero parts. Because the original reset was done under a workmanship warranty, his fix cost him $0. The 6 weeks of lost production before he called cost him roughly $110 in extra utility bills he couldn't get back.
+The string problem is a common one. A system goes back up after a reroof, and monitoring shows production well below the prior year. When it's opened up, one string has a connector that was never fully seated behind the array. Minutes of work, zero parts, and if the reset was done under a workmanship warranty, no charge. The weeks of lost production before anyone looked can't be recovered.
 
 ## Check Your Inverter and Monitoring Before Anything Else
 
@@ -87,7 +87,7 @@ Here's what homeowners in Weld and Larimer counties typically see for post-reins
 
 Two notes on this table. First, if your detach and reset was done recently, workmanship warranties commonly cover reconnection errors, so ask the company that did the reset before paying anyone. Second, costs stack when problems sit undiagnosed. A system running 25 percent low on a typical Greeley home is quietly costing $25 to $45 a month in higher utility bills, so a $300 diagnostic pays for itself fast.
 
-Tom in Johnstown learned the stacking lesson the hard way. His production dropped after a reset and he decided to wait for spring to deal with it. By the time we got up there, a heat-damaged connector had taken out an optimizer too. What would've been a $200 connector fix in November became a $640 repair in April, plus about five months of reduced production he estimated at $160. Waiting is the most expensive option on this list.
+Waiting makes it worse. A production drop after a reset left until spring can let a heat-damaged connector take out an optimizer too, turning a small connector fix into a bigger repair plus months of reduced production. Waiting is the most expensive option on this list.
 
 ## When to Stop Troubleshooting and Call a Pro
 

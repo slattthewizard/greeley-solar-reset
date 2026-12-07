@@ -51,7 +51,7 @@ Third is the reinstall and recommissioning. After your new roof is on, the mount
 
 A roofing crew can sometimes legally do part of job two. They can't do jobs one and three. And splitting one continuous process across two companies that don't talk to each other is how panels get damaged and warranties get contested.
 
-Take Mike in Evans. His roofer said they'd "handle everything" after last summer's hail. The roofer subbed the panel work to a general labor crew, who stacked seventeen panels face-down on his driveway. Three came back with cracked glass and two more had micro-crack damage that showed up in production numbers later. The labor crew's insurance denied the claim, the roofer pointed at the sub, and Mike ate about $3,800 replacing panels his insurer had already paid to protect.
+Here's how that typically goes wrong. A roofer promises to "handle everything," then subs the panel work to a general labor crew. The panels get stacked face-down on a driveway, a few come back with cracked glass, and others carry micro-crack damage that only shows up later in production numbers. The labor crew's insurer denies the claim, the roofer points at the sub, and the homeowner pays to replace panels their own policy had already covered.
 
 ## What Actually Happens When a Roofing Crew Removes Solar Panels
 
@@ -63,7 +63,7 @@ When homeowners tell us a roofer offered to include panel removal "free" or for 
 
 **Bucket three: they tell you to figure it out.** Honestly, this is fine. It's the roofer being straight with you. The problem is timing, because if you wait until the roofing crew is scheduled to start looking for solar help, you can lose one to three weeks while your claim clock keeps running.
 
-Dan in Windsor hit bucket three. His roofer gave him ten days' notice, and his original solar installer had gone out of business, which is common along the Front Range. His insurance scope initially had nothing for solar. We documented the system, gave him a written detach and reset quote, and his adjuster approved a supplement for $2,650 to cover it. The panels came off on a Tuesday, the roof went on Wednesday and Thursday, and the array was back up and producing by Friday afternoon. Total added delay to his reroof: zero days.
+Bucket three is common: the roofer gives short notice, the original solar installer has gone out of business (which happens a lot along the Front Range), and the insurance scope has nothing for solar. A written detach and reset quote submitted as a supplement usually fixes the scope, and when the detach, the roofer and the reset are booked together, the panels can come off the day before tear-off and go back up right after the roof is done, with no added delay to the reroof.
 
 If your adjuster's scope doesn't mention the solar work yet, read [does insurance cover solar detach and reset](/blog/does-insurance-cover-solar-detach-reset/) before you sign anything, then [reach out through our contact form](/#contact) and we'll put real numbers in front of your adjuster.
 
@@ -97,7 +97,7 @@ Here's how the two paths actually compare for a typical 20-panel residential sys
 
 The honest math: paying a real solar crew usually costs $1,000 to $2,500 more than a roofer's "included" price on paper. But hail claims routinely cover the detach and reset as its own line item, so the difference often isn't coming out of your pocket at all. And one cracked panel or a dead string can erase the savings several times over. Our [cost guide for panel removal and reinstall](/solar-panel-removal-reinstall-cost/) breaks down current pricing by system size.
 
-Teresa in Johnstown learned this the expensive way. Her roofer's crew removed and reinstalled her 24-panel array for $1,200. Six weeks later her electric bill jumped because half the array wasn't producing, and the roofer wouldn't come back for "electrical stuff." She paid us $1,900 to troubleshoot, rewire two strings the crew had mismatched, and replace connectors that had been left unmated in a rainstorm. Her total came to $3,100 for work her insurer would have covered once at the proper price.
+The expensive version looks like this. A roofer's crew removes and reinstalls the array cheaply. Weeks later the electric bill jumps because part of the array isn't producing, and the roofer won't come back for "electrical stuff." Troubleshooting mismatched strings and connectors left unmated in the rain then costs more than a proper detach and reset would have, for work the insurer would have covered once at the proper price.
 
 ## How to Line Up the Solar Work With Your Reroof
 

@@ -62,7 +62,7 @@ Here's the part that decides whether this storm costs you $1,000 or $15,000: you
 
 In most cases, rooftop solar attached to your house is covered under your dwelling coverage, the same bucket that covers the roof itself. That means hail damage to panels is usually a covered peril, subject to your deductible. Colorado insurers have been moving toward percentage-based wind and hail deductibles, often 1 to 2 percent of your dwelling coverage, so a home insured for $450,000 might carry a $4,500 to $9,000 hail deductible. Know your number before you file.
 
-Take Mark in Evans. A May storm cracked six of his twenty panels and chewed up his shingles. His adjuster scoped the roof at $22,000 and initially listed the solar work as a $1,500 line item, basically a token detach and reset allowance. The actual cost to detach the system, replace six panels, and reset everything was $6,800. We documented the panel damage with photos and production data, his contractor submitted a supplement, and the carrier revised the scope. Mark paid his deductible and nothing more on the solar side.
+A typical pattern: a storm cracks several panels and chews up the shingles. The adjuster scopes the roof and lists the solar work as a small token detach and reset allowance. The real cost to detach the system, replace the damaged panels, and reset everything is far higher. With panel damage documented in photos and production data, the contractor submits a supplement and the carrier revises the scope. Without that documentation, the homeowner covers the gap.
 
 That story is common, and it's why documentation matters more than negotiation. Adjusters aren't solar experts. They can see a cracked panel, but they can't see a dead string or a 30 percent production drop unless someone shows them the monitoring data. Get your damage documented by someone who works on solar before the adjuster meeting if you can, or at least before the scope gets finalized.
 
@@ -80,7 +80,7 @@ Replace the whole system. Sounds extreme, but sometimes it's the cheaper path. I
 
 Remove them permanently. Some homeowners with older systems near the end of their payback period decide the reroof is the moment to come off solar entirely. That's a legitimate choice, and the removal cost is much lower than a detach and reset. We broke down those numbers in [our post on permanent removal costs](/blog/cost-to-remove-solar-panels-permanently/).
 
-Dana in Windsor faced exactly this fork. Her fourteen-panel system was eleven years old, and hail destroyed five modules. Matching replacements didn't exist anymore. Her insurer's scope came to $9,200 for the solar portion. Rather than mixing old and new panels, she applied that payout toward a full replacement at $16,500 and paid the difference herself. Her new array produces about 40 percent more power than the old one did on its best day. Not every situation works out that cleanly, but it shows why you should price all three paths before committing to one.
+Older systems often hit exactly this fork. When an array is a decade or more old and hail destroys a few modules, matching replacements may not exist anymore. Some homeowners put the insurance payout for the solar portion toward a full replacement with newer, more efficient panels and pay the difference themselves. That isn't right for everyone, but it shows why you should price all three paths before committing to one.
 
 Whichever way you lean, get it in writing before your roofer schedules the tear-off. [Send us your details](/#contact) and we'll put together a free written estimate that covers each option, so you can hand your adjuster real numbers instead of guesses.
 
@@ -108,7 +108,7 @@ The good version: your solar contractor and your roofer coordinate dates before 
 
 If the storm knocked out your production entirely or left wiring exposed, treat it as urgent. A damaged array can sit safely once it's properly shut down, but it should be properly shut down. For storm callouts, call [(970) 286-3417](tel:+19702863417). For everything else, start with the [signs of hail damage worth acting on](/blog/signs-of-hail-damage-solar-panels/) and our [hail damage service page](/solar-hail-damage-greeley/), then get your documentation moving.
 
-A last local example. After the Eaton storm last summer, Rick called us the same week, before his adjuster visit. We inspected, found nine damaged panels plus a cracked optimizer, and put the findings in writing with photos. His initial insurance scope included the full $8,900 solar line on the first pass, no supplement fight, no delay. His neighbor waited two months to address the solar side, fought a partial denial, and ended up about $3,500 out of pocket for essentially the same damage. Same street, same hail. The difference was paperwork and timing.
+A last point on timing. Homeowners who get the panels inspected and the damage written up with photos before the adjuster visits tend to see the solar line on the first scope. Those who wait months to address the solar side often end up fighting a partial denial for essentially the same damage. The difference is paperwork and timing.
 
 ## Frequently Asked Questions
 

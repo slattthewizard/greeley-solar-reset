@@ -69,7 +69,7 @@ Four things fill this gap:
 
 **Scheduling the reset.** If you didn't book the reset when you booked the detach, you're going to the back of the line. This is the most avoidable delay on the whole list. Book both dates at once, every time.
 
-Marcus in Evans learned this one the hard way last summer. He hired a roofer who "knew a solar guy" to pull his 18-panel system, paid $1,650 for the detach, and then the solar guy went quiet. His panels sat in the garage for five weeks while his system produced nothing, which cost him about $140 in lost production on top of the stress. When he called us to finish the job, the reset itself took one day. The five-week gap was pure scheduling failure, not work.
+This one happens more than it should. A roofer who "knows a solar guy" arranges the detach, and then the solar guy goes quiet. The panels sit in a garage for weeks while the system produces nothing, which costs real money in lost production on top of the stress. When someone finally finishes the job, the reset itself takes a day. The long gap is pure scheduling failure, not work.
 
 If your system's been down for a while and you're not sure why, our article on [why a solar system stays offline after roof replacement](/blog/solar-system-offline-after-roof-replacement/) walks through the usual causes.
 
@@ -86,7 +86,7 @@ The sequence:
 
 A reset that skips commissioning is how homeowners end up with one dead string and no idea until the utility bill jumps two months later.
 
-Angela in Windsor had a 26-panel system reset after a June hailstorm reroof. Detach ran seven hours on a Tuesday, her roofer took two days, and we reset that Friday in about nine hours. Total system downtime: four days. Her all-in detach and reset cost was $3,100, her insurance scope covered it as part of the roof claim, and her monitoring showed full production by Friday evening. That's what the process looks like when the detach, the roofer, and the reset are booked as one coordinated job.
+Here's what a well-coordinated job tends to look like: detach takes most of a day, the roofer takes a couple of days, and the reset happens right after, so total system downtime is under a week. When the insurance scope already includes the detach and reset as part of the roof claim, the homeowner doesn't pay extra for that part. That's what the process looks like when the detach, the roofer, and the reset are booked as one coordinated job.
 
 Speaking of insurance, if you're reroofing from hail damage, the detach and reset is usually a line item on the roof claim. Our guide to [whether insurance covers solar detach and reset](/blog/does-insurance-cover-solar-detach-reset/) explains how that line item works and what to do if the adjuster left it off the scope.
 
@@ -124,7 +124,7 @@ Some delays you can't do anything about. A lot of them you can. Here's the list,
 - **Get your insurance scope reviewed before work starts.** If detach and reset isn't on the scope, getting it added takes days. Getting it added after the work is done takes months, if it happens at all.
 - **Clear garage space before detach day.** A crew that spends 45 minutes rearranging your garage finishes 45 minutes later.
 
-Dave in Johnstown is the cautionary tale here. His roofer's crew pulled his 22 panels themselves to "save him money," stacked them flat on the driveway, and cracked three. Between $1,900 for the replacement panels, a voided workmanship warranty on the rest of the array, and a $2,400 professional reset that his insurer initially balked at because the detach wasn't documented, his shortcut cost him over $4,300 and added a month to his timeline. A coordinated detach and reset would've run him about $2,800, fully on the insurance scope.
+The cautionary version: a roofer's crew pulls the panels themselves to "save money," stacks them flat on the driveway, and cracks a few. Between replacement panels, a possibly voided workmanship warranty on the rest of the array, and a professional reset the insurer may balk at because the detach wasn't documented, the shortcut costs far more than a coordinated detach and reset would have, and it adds weeks to the timeline.
 
 ## When to Stop Waiting and Make the Call
 

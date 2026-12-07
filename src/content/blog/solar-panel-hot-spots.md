@@ -59,13 +59,13 @@ You usually can't see the hot spot itself, but you can see its side effects if y
 
 If you're seeing any of that, stay off the roof and skip ahead to the section on when to call a pro.
 
-## The Marisol Problem: When the Adjuster Says the Panels Are Fine
+## When the Adjuster Says the Panels Are Fine
 
-Marisol in Windsor had a roof claim from the Memorial Day hail last year. The adjuster approved the shingles but wrote the solar array up as undamaged because the glass was intact. Standard outcome. Her roofer scheduled the reroof and called us for the [detach and reset](/solar-detach-reset-greeley/).
+It's a standard outcome: the adjuster approves the shingles but writes the solar array up as undamaged because the glass is intact. The roofer schedules the reroof and calls in a solar company for the [detach and reset](/solar-detach-reset-greeley/).
 
-Before we pulled the panels, we ran a thermal scan as part of our pre detach documentation. Three panels showed clear hot spots, and one had visible backsheet browning that lined up with the thermal image. We photographed everything, matched the damage pattern to the hail direction, and sent the package to her adjuster as a supplement.
+A thermal scan before the panels come down is cheap insurance. If panels show clear hot spots, or backsheet browning that lines up with the thermal image, photos matched to the hail direction can go to the adjuster as a supplement.
 
-The carrier added $2,850 to her scope to replace the three panels. Without the scan, she'd have paid us to reinstall three panels that were quietly dying, and by the time her production numbers made the problem obvious, the claim would've been closed. If your reroof is coming up and nobody has put a thermal camera on your array yet, [reach out through our contact form](/#contact) and we'll fold the scan into your detach quote.
+Without the scan, the homeowner pays to reinstall panels that are quietly dying, and by the time production numbers make the problem obvious, the claim may be closed. If your reroof is coming up and nobody has put a thermal camera on your array yet, [reach out through our contact form](/#contact) and ask for the scan with your detach quote.
 
 ## How Pros Find Hot Spots on Solar Panels
 
@@ -93,7 +93,7 @@ Here's the honest range of what you're looking at, based on what these jobs actu
 
 Two notes on that table. First, panel replacement pricing depends on whether your panel model is still made, since discontinued panels can force a partial array redesign and a bigger supplement. Second, if your roof is being replaced anyway, replacing hot spot panels during the reset is dramatically cheaper than mobilizing a crew twice, because the labor overlaps.
 
-Gary in Eaton learned the second point the expensive way. His array came down and went back up during his reroof in April, and he waved off the thermal scan to save a little money. By August his monitoring showed one panel down hard, and the backsheet had scorched. Because the crew had to come back out for a single panel swap, he paid $1,150 all in, when catching it during the reset would've cost him about $600 and one less service call.
+The second point is the one people skip. Wave off the thermal scan during a reroof, and a damaged panel can fail a few months later, scorching its backsheet. A single-panel swap as its own service call costs more than catching it during the reset, when the labor overlaps.
 
 ## Hot Spots and Your Hail Claim
 
@@ -107,7 +107,7 @@ Supplements are normal, not adversarial. If hot spots surface after your initial
 
 One caution in the other direction. Not every underperforming panel is hail damage, and claiming hot spots that turn out to be soiling or a bad optimizer burns your credibility with the carrier. Get the diagnosis first, then make the claim. If you're not sure whether what you're seeing is storm related, our rundown of the [signs of hail damage on solar panels](/blog/signs-of-hail-damage-solar-panels/) is a good place to start.
 
-Ray in Evans is the version of this story that goes right. Post storm thermal scan found hot spots on seven panels across his 24 panel array. We documented everything while his roof claim was open, the carrier paid $6,400 for the panel replacements on top of the detach and reset, and his out of pocket for the solar side was his deductible and nothing else. Timeline was the whole game. The scan happened in week two of the claim, not month eight.
+The version that goes right: a post-storm thermal scan finds hot spots while the roof claim is still open, everything gets documented, and the carrier pays for the panel replacements on top of the detach and reset. Timing is the whole game. Scan in the first weeks of the claim, not months later.
 
 ## When to Stop DIY and Call Someone
 

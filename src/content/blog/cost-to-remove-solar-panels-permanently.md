@@ -114,7 +114,7 @@ That's not a scare tactic to sell you labor. Take a look at our [solar panel rem
 
 **Get a written scope, not a phone number.** A real removal quote lists panel count, racking removal, penetration sealing, electrical decommissioning, disposal, and permits if required. A number scribbled on a card tells you nothing about what's included. Free written estimates exist for a reason, and ours are genuinely free. [Request one here](/#contact).
 
-One last local example. Tom owns a rental in Windsor with a 16-panel system the previous owner installed. Panels were fine, but the roof under them was toast after last summer's hail and his insurance scope covered detach and reset. He'd called us for permanent removal, assuming that was his only option. The detach and reset came to $2,700 against roughly $2,900 for removal, and he kept a working solar array that helps him market the rental. The point isn't that removal is wrong. The point is to price both options before you decide. If insurance is involved, our post on [whether insurance covers solar detach and reset](/blog/does-insurance-cover-solar-detach-reset/) explains what adjusters will and won't pay for.
+One last point. Homeowners often call about permanent removal because they assume it's the only option, when the roof claim already covers a detach and reset and the two jobs cost about the same. Removal isn't wrong. The point is to price both options before you decide. If insurance is involved, our post on [whether insurance covers solar detach and reset](/blog/does-insurance-cover-solar-detach-reset/) explains what adjusters will and won't pay for.
 
 ## When to Schedule Removal and How Long It Takes
 

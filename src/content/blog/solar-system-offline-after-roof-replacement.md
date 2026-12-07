@@ -37,7 +37,7 @@ That's a lot of steps, and every step is a chance for something to get missed. H
 - **A connector didn't seat fully.** MC4 connectors on the roof click together by hand. One that's almost-but-not-quite locked can work for a day and then drop a whole string.
 - **Something got damaged.** Cracked panel glass, a pinched wire under a mounting foot, a microinverter that took a knock. Less common, but it happens, especially when a roofing crew moved the panels instead of a solar crew.
 
-Mark in Evans lived this exact story last fall. His reroof wrapped on a Friday, his Enphase app showed the system offline all weekend, and by Monday he was convinced the roofers had wrecked his array. Our tech found the rapid shutdown switch still in the off position, flipped it, and watched all 24 panels come back in under 20 minutes. Total cost: a $189 diagnostic visit and a lot of relief. If your system's been dark since the reroof, [reach out for a free written estimate](/#contact) or call us at [(970) 286-3417](tel:+19702863417) before you assume the worst.
+A very common version: the reroof wraps on a Friday, the monitoring app shows the system offline all weekend, and by Monday the homeowner is convinced the roofers wrecked the array. Often the rapid shutdown switch is simply still in the off position, and the panels come back within minutes once it's flipped. If your system's been dark since the reroof, [reach out for a free written estimate](/#contact) or call [(970) 286-3417](tel:+19702863417) before you assume the worst.
 
 ## Safe Checks You Can Do Before Calling Anyone
 

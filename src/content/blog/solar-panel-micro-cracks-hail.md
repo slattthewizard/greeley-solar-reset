@@ -35,7 +35,7 @@ So here's the trap. The glass often holds. Homeowners look up, see no shattered 
 
 Those fractures don't show up in photos from the ground. Most don't show up in photos from the roof either. And once your claim closes without them documented, getting a supplement approved gets a lot harder.
 
-Marcus in Evans learned this the hard way. After the storm that totaled his roof, his installer did a quick visual check and said the array looked clean. Eight months later his monitoring app showed production down 21 percent compared to the prior summer. Electroluminescence testing found cell fractures in 11 of his 24 panels. His insurer eventually paid $14,600 to replace them, but only after a reopened claim, two inspections, and four months of back and forth that a proper inspection during the reroof would have skipped entirely.
+This is how it usually goes. After the storm that totals the roof, someone does a quick visual check and says the array looks clean. Months later the monitoring app shows production well down compared to the prior summer, and electroluminescence testing finds cell fractures across many panels. The insurer may still pay, but only after a reopened claim, more inspections, and months of back and forth that a proper inspection during the reroof would have skipped.
 
 If you're mid-reroof right now and nobody has actually tested your panels, [get in touch with us](/#contact) before the adjuster finalizes the scope. A free written estimate and a documented inspection now beats a supplement fight next spring. You can also call us at [(970) 286-3417](tel:+19702863417), especially if you've got active storm damage.
 
@@ -67,7 +67,7 @@ Here's the typical progression we see on Front Range roofs:
 3. **Years three to five:** Isolated cell sections create hot spots, where blocked current turns into heat. Hot spots can brown the backsheet and in rare cases become a fire risk. We covered that in our post on [solar panel hot spots](/blog/solar-panel-hot-spots/).
 4. **Beyond:** Bypass diodes fail, whole panel strings underperform, and inverters start throwing errors.
 
-Dana in Windsor saw exactly this arc. Her roofer told her the panels were fine after a 2024 storm. When we detached her array for a reroof this spring, 9 of her 18 panels showed snail trails you could see once the panels were on the ground in good light. Her production logs backed it up: down 17 percent. We documented everything, her adjuster reopened the hail claim, and the supplement came back at $11,200 for panel replacement, on top of the detach and reset she was already getting.
+That arc is common. A roofer says the panels look fine after a storm. Then, when the array comes down for a reroof, snail trails show up once the panels are on the ground in good light, and the production logs back it up. With that documented, an adjuster can reopen the hail claim and supplement it for panel replacement on top of the detach and reset.
 
 ## How to Check for Micro Cracks From Hail Without Guessing
 
@@ -106,7 +106,7 @@ You can push back, but timing matters:
 
 We break down the coverage side in detail in [does insurance cover solar detach and reset](/blog/does-insurance-cover-solar-detach-reset/), and if your array does need panels swapped, our post on [hail-damaged solar panel replacement cost](/blog/hail-damaged-solar-panel-replacement-cost/) covers real numbers.
 
-Tom in Johnstown is the good version of this story. His roofer flagged us in early, before the adjuster's second visit. We EL-tested the array during the detach, found fractures in 6 of 20 panels, and handed the adjuster the images with the panel serial numbers matched to the report. The supplement for $5,400 in panel replacements was approved in nine days, and his reroof never stalled waiting on it.
+The good version: the roofer brings a solar company in early, before the adjuster's second visit. The array gets EL-tested during the detach, and the adjuster receives the images with panel serial numbers matched to the report. A supplement backed like that tends to move quickly, and the reroof doesn't stall waiting on it.
 
 If you're at this stage, [request a free written estimate](/#contact) and tell us where your claim stands. We work with adjusters every week and we'll tell you straight whether your panels are worth testing.
 

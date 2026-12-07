@@ -49,7 +49,7 @@ Here's what visible damage looks like:
 
 **Cracked or drooping conduit and wiring.** Look at the exposed conduit runs along the roof edge. Cracked conduit means water reaches wiring, and that's a problem that grows quietly.
 
-Teresa in Windsor called us two days after the June storm that hammered the Water Valley area. From her yard she could see spiderweb cracks on three panels on the south face. Her insurance adjuster initially scoped only the roof. Because she had clear photos of the shattered glass, the scope got supplemented to include three replacement panels plus detach and reset for the full array. The panel portion alone added $2,850 to her claim, money she'd have eaten herself if she'd assumed the panels were fine.
+Here's why photos matter. When a homeowner can see spiderweb cracks on panels from the yard and photographs them, a roof-only scope can be supplemented to include replacement panels plus detach and reset for the full array. Assume the panels are fine and skip the photos, and that money is often gone.
 
 One important note: a visibly cracked panel sometimes still produces power, which convinces people it's okay. It isn't. We cover why in detail in [can a cracked solar panel still work](/blog/cracked-solar-panel-still-work/), but the short version is that a cracked panel is a slow leak, not a stable condition.
 
@@ -69,7 +69,7 @@ Watch for these over the weeks after a storm:
 
 **New inverter errors or ground faults.** Moisture intrusion from a compromised panel or cracked conduit often trips ground fault errors on the inverter. An error code that appears within days of a storm is worth taking seriously.
 
-Mark in Eaton learned this the expensive way, then the less expensive way. After a golf ball hail storm, his panels passed his own eyeball check and he moved on. Eight months later he noticed his true-up bill from the utility had crept way up. His monitoring showed production down 22 percent year over year. An inspection with a thermal camera found micro crack damage across nine panels. Because he had dated storm photos of his dented gutters and the production history, his insurer accepted the claim even months later. Panel replacement plus the labor came to $9,400, covered minus his deductible. Without that documentation, he'd have been buying nine panels out of pocket.
+Delayed damage is common. Panels pass an eyeball check after a big hail storm, and months later the utility true-up bill creeps up. Monitoring shows production down year over year, and an inspection with a thermal camera finds micro-crack damage across several panels. With dated storm photos and production history, an insurer may still accept the claim months later. Without that documentation, the homeowner is buying those panels out of pocket.
 
 ## Check Your Production Numbers Before You Call Anyone
 
@@ -102,7 +102,7 @@ Numbers vary by system size and roof type, but here's what homeowners around Gre
 
 Two things make these numbers easier to swallow. First, when hail is the cause, most homeowner policies treat panel damage the same as roof damage, so you're typically looking at your deductible rather than the full figure. We walk through how adjusters handle this in [does insurance cover solar detach and reset](/blog/does-insurance-cover-solar-detach-reset/). Second, if your roof is being replaced anyway, the detach and reset labor is usually part of the roof claim scope, because the roofer can't work under the array.
 
-Timing matters more than most people realize. Dan in Fort Lupton spotted a burn mark on one panel about a year after a storm he never filed on. By then, connecting the damage to a specific event was nearly impossible, and his claim window arguments went nowhere. He paid $1,200 out of pocket for one panel replacement plus a wiring repair the hot spot had cooked. The same damage documented the week of the storm would likely have cost him nothing beyond his deductible.
+Timing matters more than most people realize. Spot a burn mark on a panel a year after a storm you never filed on, and connecting the damage to a specific event becomes nearly impossible. The replacement and any wiring repair the hot spot cooked then come out of pocket. The same damage documented the week of the storm would likely have cost nothing beyond the deductible.
 
 If you want the inspection done and documented before your adjuster meeting, [request a free written estimate](/#contact) and we'll put eyes and a thermal camera on it.
 

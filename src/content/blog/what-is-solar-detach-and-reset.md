@@ -45,7 +45,7 @@ Two reasons: licensing and liability. Solar panels are part of an electrical sys
 
 There's also your equipment warranty to think about. Most panel and inverter manufacturers require that removal and reinstallation be done by qualified solar technicians. If a roofing laborer cracks a panel carrying it down a ladder, or a connector gets reseated wrong and arcs later, you can end up fighting the manufacturer, the roofer's insurance, and your own carrier all at once.
 
-Here's what that looks like when it goes wrong. A homeowner in Windsor, Dana, let her roofing crew "save her some money" by pulling 16 panels themselves last summer. Two panels came off the roof with cracked glass, and the crew stacked the rest face-down on the driveway. By the time a solar company got involved, she was looking at $2,400 in panel replacements and repairs that her roofer's insurance fought for months. The detach quote she'd turned down was $1,900.
+Here's what that looks like when it goes wrong. A roofing crew offers to "save some money" by pulling the panels themselves. A couple of panels come off the roof with cracked glass, and the rest get stacked face-down on the driveway. By the time a solar company gets involved, the replacement and repair bill is bigger than the detach quote that was turned down, and the roofer's insurer may fight it for months.
 
 ## What Does a Solar Detach and Reset Actually Involve?
 
@@ -82,7 +82,7 @@ Here's a realistic picture for our service area:
 
 A few notes on those numbers. First, if your reroof is part of a hail claim, the detach and reset is usually a line item in the insurance scope, so the out-of-pocket hit is often much smaller than the sticker price. We covered how that works in [does insurance cover solar detach and reset](/blog/does-insurance-cover-solar-detach-reset/). Second, quotes vary between companies more than you'd expect, and the cheapest number isn't always covering the same work.
 
-Real example: Mike in Evans had a 24-panel system and a roof scope from a July storm. His adjuster's initial estimate included $2,100 for detach and reset. Our written quote came in at $3,450 because his 2015-era racking used a discontinued mount that had to be replaced across the whole array. We documented it, his roofer submitted the supplement, and the carrier paid the difference. Mike's actual out-of-pocket: his deductible, which he owed anyway. The homeowner two streets over who skipped the documentation ate a $1,300 gap himself.
+A common supplement scenario: the adjuster's initial estimate includes a detach and reset figure, but the written quote comes in higher because older racking uses a discontinued mount that has to be replaced across the whole array. With that documented, the roofer submits a supplement and the carrier often pays the difference, leaving the homeowner with the deductible they owed anyway. Skip the documentation and the gap is yours.
 
 Want a number for your actual roof instead of a range? [Request a free written estimate](/#contact). It costs nothing, and it's the document your adjuster will want to see anyway.
 
@@ -94,7 +94,7 @@ A **detach and reset** assumes the panels are coming back. The system stays your
 
 A **permanent removal** means the panels come off and stay off. That involves de-registering the system, capping the roof penetrations permanently, removing conduit runs, and often coordinating with your utility to close out net metering. It's a different job with different costs, and if that's what you actually need, start with our guide to the [cost to remove solar panels permanently](/blog/cost-to-remove-solar-panels-permanently/).
 
-Where it gets interesting is hail damage. Sometimes a detach turns into a partial replacement, because the ground-level inspection reveals panels that took hits. Frank in Johnstown had us out for a straightforward 18-panel detach ahead of his reroof last fall. During the detach, our crew found shatter patterns on three panels and micro-crack signatures on two more that looked fine from the ground. Because his hail claim was still open, those five panels went into a supplement, and the carrier approved roughly $4,100 in panel replacement on top of the roof scope. If he'd waited until after the claim closed, that money was gone.
+Where it gets interesting is hail damage. Sometimes a detach turns into a partial replacement, because the close-up inspection reveals panels that took hits. A straightforward detach ahead of a reroof can turn up shatter patterns on some panels and micro-crack signatures on others that looked fine from the ground. If the hail claim is still open, those panels can go into a supplement. Once the claim closes, that money is usually gone.
 
 That's why the detach visit doubles as your best inspection opportunity. The U.S. Department of Energy's [homeowner's guide to going solar](https://www.energy.gov/energysaver/homeowners-guide-going-solar) is a good primer on how these systems are put together and why panel condition drives production, if you want the background reading.
 

@@ -44,9 +44,9 @@ If you're mid-claim right now and not sure whether your scope includes the solar
 
 ## When Insurance Covers Solar Panel Removal for a Roof Replacement
 
-The cleanest version of this claim looks like the one Dan ran in Windsor last summer. Hail came through in June, his roofer confirmed the shingles were done, and the adjuster approved a full replacement. Dan has a 22-panel system, and the first scope the carrier sent had exactly zero dollars for solar.
+The cleanest version of this claim goes like this. Hail comes through, the roofer confirms the shingles are done, and the adjuster approves a full replacement. The homeowner has a sizable solar array, and the first scope the carrier sends has exactly zero dollars for solar.
 
-That's not unusual. First scopes miss solar constantly, especially after a big storm when adjusters are writing 15 roofs a day. Dan's roofer flagged it, we wrote a detach and reset estimate for $4,300, and the roofer submitted it as a supplement. The carrier approved it in about two weeks. Dan paid his deductible once, on the whole claim, and the solar work was folded into the total.
+That's not unusual. First scopes miss solar constantly, especially after a big storm when adjusters are writing a lot of roofs a day. The roofer flags it, a solar company writes a detach and reset estimate, and the roofer submits it as a supplement. When the paperwork is complete, the carrier typically folds the solar work into the claim, and the homeowner pays the deductible once, on the whole claim.
 
 That's the pattern that works:
 
@@ -64,9 +64,9 @@ Coverage existing on paper and money landing in your bank account are two differ
 
 **The scope leaves solar out entirely.** This is the most common miss. The adjuster writes the roof, notes "solar array present," and moves on. If nobody supplements, nobody pays. You have to ask.
 
-**The scope includes a lowball number.** Maria in Evans had a 16-panel system and her carrier's first scope allowed $1,100 for detach and reset. That's not a real number for 16 panels with rail removal, safe storage, new flashing at every mount point, and a full electrical recommission. Her actual cost was $2,900. We put the estimate in writing with a line-by-line breakdown, her roofer submitted it, and the carrier paid the difference. If she'd taken the first number, she'd have been out $1,800 for no reason. Scope pricing varies a lot between estimates, and our post on [why solar detach and reset quotes vary](/blog/why-solar-detach-reset-quotes-vary/) explains what drives the spread.
+**The scope includes a lowball number.** A first scope sometimes allows a token figure for detach and reset that doesn't reflect rail removal, safe storage, new flashing at every mount point, and a full electrical recommission. A written estimate with a line-by-line breakdown, submitted by the roofer as a supplement, is how that gap usually gets paid. Taking the first number means eating the difference for no reason. Scope pricing varies a lot between estimates, and our post on [why solar detach and reset quotes vary](/blog/why-solar-detach-reset-quotes-vary/) explains what drives the spread.
 
-**The roofer says they'll handle it, then subcontracts it badly.** Kurt and Lisa in Johnstown had a roofer who quoted the solar work at $5,600 through an out-of-town sub, roughly $1,800 above the going rate for their 18-panel system. Worse, the sub had no plan for recommissioning the system with the inverter manufacturer. They got a second quote from us at $3,800, their carrier paid it without a fight, and their system was back online the day after the roof was done. The lesson: get the solar number from a solar company, not as a pass-through markup.
+**The roofer says they'll handle it, then subcontracts it badly.** Some roofers pass the solar work through an out-of-town sub with a markup on top, and the sub has no plan for recommissioning the system with the inverter manufacturer. A second quote straight from a solar company is the easy check. The lesson: get the solar number from a solar company, not as a pass-through markup.
 
 **The claim mixes covered and non-covered work.** If the carrier approved the back slope but you're paying out of pocket to redo the front, expect the D&R to be split proportionally. That's negotiable, but you need to see it coming.
 

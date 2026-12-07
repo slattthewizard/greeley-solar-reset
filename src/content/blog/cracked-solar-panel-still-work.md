@@ -57,7 +57,7 @@ It depends on where the crack is and what it touched. Rough ranges we see in the
 | Crack through cells or busbars | 30-100% | High, hot spot risk | Take it offline, replace the panel |
 | Water intrusion behind glass | Falling fast | High | Shut the string down, call a pro |
 
-The loss isn't always limited to the damaged panel, either. On systems with string inverters, panels are wired in series, and a badly damaged panel can drag down every panel on its string. Dana in Windsor found this out the hard way. One panel took a hail strike, and her monitoring showed the whole 10-panel string down about 30 percent. That worked out to roughly $35 a month in lost production. The fix was one $780 panel replacement, and the string came right back.
+The loss isn't always limited to the damaged panel, either. On systems with string inverters, panels are wired in series, and a badly damaged panel can drag down every panel on its string. One hail strike on one panel can show up in monitoring as a whole string running well below normal. Replacing that single panel usually brings the string right back.
 
 The other thing to know is that even healthy panels lose a little output every year, about half a percent annually according to research from the [National Renewable Energy Laboratory](https://www.nrel.gov/pv/) here in Colorado. A cracked panel degrades far faster than that baseline, which is exactly the argument you make to an insurance adjuster who says "but it's still producing."
 
@@ -69,7 +69,7 @@ Here's the part that matters more than lost kilowatt-hours. A cracked panel isn'
 
 **Hot spots** are the big one. When some cells in a panel are damaged and others aren't, the healthy cells can push current through the damaged area, which turns that spot into a little resistor. Resistors make heat. We've measured hot spots well over 200 degrees Fahrenheit on damaged panels. Left long enough, they scorch the backsheet and, in rare cases, start fires. We covered the mechanics in our post on [solar panel hot spots](/blog/solar-panel-hot-spots/).
 
-Rick in Eaton called us about a "weird brown mark" on the back of a panel his roofer spotted during a reroof estimate. That mark was a hot spot burn on a panel that had been cracked in a hailstorm two summers earlier and left in service because "it still worked." The panel got replaced for $1,150 including labor, and honestly he was lucky the damage stopped at one panel.
+A common version of this: a roofer doing a reroof estimate spots a "weird brown mark" on the back of a panel. That mark is often a hot spot burn on a panel that cracked in a hailstorm years earlier and was left in service because "it still worked." The panel has to be replaced at that point, and the owner is lucky if the damage stopped at one panel.
 
 **Water intrusion** is the second hazard. Cracked glass lets moisture reach live electrical components. That can cause ground faults, corroded connections, and arc faults, which is the failure mode fire marshals worry about. If you see moisture, fogging, or discoloration inside the glass, that panel should come offline.
 
@@ -90,7 +90,7 @@ Typical numbers we see across Weld and Larimer counties:
 
 Here's where it connects to your roof. If hail cracked your panels, it almost certainly hammered your shingles too, and most cracked-panel jobs we do are part of a bigger reroof. That means a [solar detach and reset](/solar-detach-reset-greeley/), where the panels come off, the roofers do their work, and the panels go back up, minus any panels the insurance scope replaced.
 
-Marcus in Evans is a good example of how this plays out when it goes right. Golf-ball hail in May cracked six of his twenty panels and totaled his shingle roof. His insurer initially scoped only the roof. We tested the array, documented the six cracked panels plus two more with hidden cell damage, and his adjuster approved a supplement. Final scope: $11,400 for eight replacement panels plus the detach and reset labor, on top of the roof itself. His out-of-pocket was his deductible. Without the testing report, he'd have eaten the panel cost or left damaged panels in service.
+Here's how this plays out when it goes right. Hail cracks several panels and totals the shingle roof, and the insurer initially scopes only the roof. The array gets tested, the cracked panels and any with hidden cell damage are documented, and the adjuster approves a supplement for replacement panels plus the detach and reset labor, on top of the roof itself. Without the testing report, the homeowner either eats the panel cost or leaves damaged panels in service.
 
 Timing matters here. Most homeowner policies want storm damage reported within a year, and some scopes get harder to supplement once the roof work is closed out. If you suspect [hail damage on your solar panels](/solar-hail-damage-greeley/), get it documented before the roofing claim wraps up, not after.
 

@@ -37,7 +37,7 @@ System design matters just as much. String inverters, microinverters, and power 
 
 Then there's what happens between removal and reinstall. If your roofer finishes in two days, panels might stay on site under tarps. If the reroof drags for three weeks waiting on materials, someone has to store your panels safely, and that storage should show up in the price. The U.S. Department of Energy's [homeowner's guide to going solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) is a useful primer on how these systems are put together, which helps explain why taking one apart isn't a simple lift-and-shift.
 
-Mike in Evans lived this exact spread last spring. His three bids for a 24-panel system came in at $2,800, $4,600, and $7,200. When he asked each company what was included, the $2,800 bid covered removal and reinstall only. No permit, no storage, no inspection, no restart. The $4,600 bid covered everything, in writing. The $7,200 bid was from a solar installer two hours away pricing in windshield time. He took the middle bid and the final invoice matched it to the dollar.
+A spread like this is normal. Three bids for the same system can be thousands of dollars apart. Ask each company what's included: the lowest often covers removal and reinstall only, with no permit, no storage, no inspection, and no restart. A mid-range bid may cover everything, in writing. The highest may be a distant installer pricing in drive time. Compare scopes, not totals.
 
 ## The Line Items a Fair Quote Should Spell Out
 
@@ -76,7 +76,7 @@ Not sure what your current bids actually cover? Send them our way through the [c
 
 Around Greeley, a lot of reroofs start with a hailstorm, and insurance changes how quotes get built. When your roof claim includes solar, the detach and reset is usually a line item in the adjuster's scope. The question is whether that line item matches reality.
 
-Dan and Priya in Eaton had a June storm total their shingles. The initial insurance scope allowed $1,900 for solar detach and reset on their 26-panel system. Every real bid they collected came in between $4,200 and $5,100. That gap isn't unusual, because scope software often prices solar R&R with generic labor rates that don't reflect an actual crew, permit, and recommissioning.
+A common pattern: a storm totals the shingles, and the initial insurance scope allows a figure for solar detach and reset that every real bid comes in well above. That gap isn't unusual, because scope software often prices solar R&R with generic labor rates that don't reflect an actual crew, permit, and recommissioning.
 
 The fix was a supplement. Their contractor submitted the detailed detach and reset quote with per-panel pricing, permit fees, and the recommissioning line broken out, and the carrier revised the allowance to $4,480. They paid their deductible and nothing more for the solar work. A vague one-line quote would have made that supplement much harder to win.
 

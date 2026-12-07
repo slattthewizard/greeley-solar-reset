@@ -53,7 +53,7 @@ Almost every leak we trace under an array comes back to one of six causes. Knowi
 
 **6. A roof that was already at end of life when the panels went on.** Panels last 25 to 30 years. If they were installed on a roof that had 8 years left, the shingles under and around the array will fail on schedule regardless of how good the solar work was. The [U.S. Department of Energy's homeowner solar guidance](https://www.energy.gov/energysaver/planning-home-solar-electric-system) specifically recommends dealing with roof condition before panels go up for exactly this reason.
 
-Mark, a homeowner in Evans, called us after finding water stains in his attic two years after his install. We lifted four panels and found three lag bolts that had missed the rafter entirely. The fix ran him $2,850 for a partial detach, deck patch, new properly flashed mounts, and reset. Not cheap, but a fraction of what the rot would have cost him in year five.
+A common finding when panels over a leak are lifted: lag bolts that missed the rafter entirely. The fix is a partial detach, a deck patch, new properly flashed mounts, and a reset. Not cheap, but a fraction of what the rot would cost a few years later.
 
 ## Is It the Roof or the Solar Mounts? How to Tell
 
@@ -81,7 +81,7 @@ Once you know the cause, the fix falls into one of four buckets.
 
 **Option 4: Permanent removal.** Rare, but if the system is old, underproducing, or the numbers no longer work, some homeowners have us remove the array for good and cap the roof cleanly.
 
-One warning from the field. Luis in Johnstown tried Option 1 himself with a $40 tube of roofing sealant over what he thought was the bad mount. He sealed the wrong penetration, the leak kept running for another four months, and by the time we opened it up, the deck repair had grown from a patch to a 4-by-8 sheet. His final bill was $1,900 instead of the roughly $600 a targeted early repair would have cost.
+One warning. A tube of roofing sealant over what looks like the bad mount is tempting. Seal the wrong penetration, though, and the leak keeps running for months, and the deck repair can grow from a patch to a full sheet. A targeted early repair is almost always cheaper.
 
 ## What These Repairs Cost in Northern Colorado
 
@@ -105,7 +105,7 @@ In Weld and Larimer counties, a lot of "mystery" leaks under arrays trace back t
 
 Here's the trap. The adjuster scopes the roof, approves a replacement for the exposed shingle field, and nobody lifts a panel. The reroof happens around the array or with a rushed detach, the damaged penetrations under the panels never get addressed, and the homeowner inherits a slow leak under a brand-new roof.
 
-Dana in Windsor lived exactly this. Her 2024 hail claim paid $14,500 for a reroof, but the original scope had no solar line item at all. We documented the mount damage under her array, her contractor submitted a supplement, and the carrier added $3,200 for a proper detach and reset. Her penetrations were renewed along with the shingles, and the ceiling stain that prompted her first call never came back.
+This happens often with hail claims. A reroof scope sometimes has no solar line item at all. When the mount damage under the array is documented and the contractor submits a supplement, carriers commonly add a proper detach and reset, so the penetrations get renewed along with the shingles.
 
 If your roof took hail in the last couple of seasons, check the panels too, not just the shingles. Our guide to [spotting hail damage on solar panels](/blog/signs-of-hail-damage-solar-panels/) covers what's visible from the ground, and our [solar hail damage service page](/solar-hail-damage-greeley/) explains how we document mount and panel damage in a format adjusters actually accept.
 

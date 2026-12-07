@@ -97,7 +97,7 @@ We handle the solar side. That means taking the array down before the tear-off, 
 
 If a single contractor offers to do all of it with one crew, ask a plain question: who carries the warranty on the electrical work when a panel stops producing eight months from now. If you're partway through this already and just want to know your next move, call [(970) 286-3417](tel:+19702863417) and describe where things stand. Have your panel count ready.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

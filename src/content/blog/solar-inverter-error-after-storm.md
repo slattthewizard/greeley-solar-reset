@@ -25,7 +25,7 @@ Here's the short version. Most inverter errors after a storm fall into one of th
 
 We see this constantly in Greeley, Evans, Windsor, and the rest of Weld and Larimer counties. Northern Colorado sits in one of the most active hail corridors in the country, and inverters are often the first part of a solar system to announce that something upstream took a hit.
 
-This guide walks through what the common error types mean, what you can safely check yourself, and where the line is between DIY and calling someone with a meter and a harness. If your system is dark and you'd rather just talk to a human, our storm line answers around the clock at [(970) 286-3417](tel:+19702863417).
+This guide walks through what the common error types mean, what you can safely check yourself, and where the line is between DIY and calling someone with a meter and a harness. If your system is dark and you'd rather just talk to a human, call [(970) 286-3417](tel:+19702863417).
 
 ## Why Storms Knock Inverters Into Error Mode
 
@@ -69,7 +69,7 @@ You don't need us for everything. Here's the homeowner-safe checklist, in order:
 4. **Do one restart, the right way.** Turn off the AC breaker for the solar system, turn the DC disconnect off, wait five minutes, then reverse the order: DC on, then AC on. One time. If the code comes back, stop restarting. Repeatedly resetting an arc fault or ground fault is like clearing a smoke alarm without looking for the fire.
 5. **Look from the ground only.** Binoculars or a phone zoom from the yard. Look for shattered glass, panels sitting crooked, or wiring hanging below the array. Do not get on the roof, and absolutely do not open the inverter, junction boxes, or touch array wiring. The DC side of a solar array is energized whenever the sun is up, disconnect or not, and it carries enough voltage to kill.
 
-That's the whole safe list. Ground faults, arc faults, isolation errors that persist, physical damage, or a dead inverter all mean it's time for a professional with the right meters and fall protection. If any of those describe your system right now, [request a free written estimate](/#contact) and we'll get eyes on it, or call [(970) 286-3417](tel:+19702863417) if water or burning smells are involved. Our [emergency solar service in Greeley](/emergency-solar-service-greeley/) runs 24/7 during storm season for exactly this.
+That's the whole safe list. Ground faults, arc faults, isolation errors that persist, physical damage, or a dead inverter all mean it's time for a professional with the right meters and fall protection. If any of those describe your system right now, [request a free written estimate](/#contact) and we'll get eyes on it, or call [(970) 286-3417](tel:+19702863417) if water or burning smells are involved. Our [emergency solar service in Greeley](/emergency-solar-service-greeley/) is for exactly this.
 
 The National Weather Service's guidance on [lightning safety](https://www.weather.gov/safety/lightning) is also blunt on this point: after electrical storms, leave energized equipment to people trained on it.
 

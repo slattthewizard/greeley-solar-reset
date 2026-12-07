@@ -116,7 +116,7 @@ Everything above the roofline is where your part of this job ends. Here's the ho
 
 There's also a claims reason to bring in a professional early. Adjusters see a lot of roofs and not many solar arrays. A written inspection report with thermal images and production data gives the adjuster something concrete to put in the scope. Homeowners who show up with "the panels look weird" get a very different outcome than homeowners who show up with documentation. The Department of Energy's research labs have published plenty on how hail affects modules, and [NREL](https://www.nrel.gov/), right down the road in Golden, is a good rabbit hole if you want the engineering side.
 
-Our [solar hail damage service](/solar-hail-damage-greeley/) covers the full sequence: inspection, documentation for your claim, coordination with your roofer, and detach and reset if the roof is coming off. We answer the emergency line 24/7 during storm season at [(970) 286-3417](tel:+19702863417), because hail doesn't schedule itself for business hours.
+Our [solar hail damage service](/solar-hail-damage-greeley/) covers the full sequence: inspection, documentation for your claim, coordination with your roofer, and detach and reset if the roof is coming off. For storm damage, call [(970) 286-3417](tel:+19702863417).
 
 The short version of this whole article: trust your production data over your eyeballs, document everything the week of the storm, stay off the roof, and get a written inspection before the adjuster writes the scope. Hail damage that's caught early is an insurance claim. Hail damage that's caught late is your money.
 

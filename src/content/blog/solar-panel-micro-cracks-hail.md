@@ -37,7 +37,7 @@ Those fractures don't show up in photos from the ground. Most don't show up in p
 
 Marcus in Evans learned this the hard way. After the storm that totaled his roof, his installer did a quick visual check and said the array looked clean. Eight months later his monitoring app showed production down 21 percent compared to the prior summer. Electroluminescence testing found cell fractures in 11 of his 24 panels. His insurer eventually paid $14,600 to replace them, but only after a reopened claim, two inspections, and four months of back and forth that a proper inspection during the reroof would have skipped entirely.
 
-If you're mid-reroof right now and nobody has actually tested your panels, [get in touch with us](/#contact) before the adjuster finalizes the scope. A free written estimate and a documented inspection now beats a supplement fight next spring. You can also call us at [(970) 286-3417](tel:+19702863417), including the 24/7 line if you've got active storm damage.
+If you're mid-reroof right now and nobody has actually tested your panels, [get in touch with us](/#contact) before the adjuster finalizes the scope. A free written estimate and a documented inspection now beats a supplement fight next spring. You can also call us at [(970) 286-3417](tel:+19702863417), especially if you've got active storm damage.
 
 ## How Hail Causes Micro Cracks in Solar Panels
 
@@ -132,7 +132,7 @@ One more thing worth saying plainly: don't test panels yourself. A solar array p
 
 If hail hit your roof hard enough to trigger a replacement, assume your panels took damage until real testing says otherwise. Micro cracks are invisible, they get worse every season, and the window to claim them closes fast once your file does.
 
-Check your production numbers today. If they're down, or if your reroof is scheduled and nobody has talked about testing the panels, call us at [(970) 286-3417](tel:+19702863417). Free written estimates, licensed and insured, and a 24/7 emergency line when the next storm rolls through Weld County.
+Check your production numbers today. If they're down, or if your reroof is scheduled and nobody has talked about testing the panels, call us at [(970) 286-3417](tel:+19702863417). Free written estimates, and help when the next storm rolls through Weld County.
 
 ## Frequently Asked Questions
 

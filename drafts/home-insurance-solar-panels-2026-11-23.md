@@ -88,7 +88,7 @@ Do these now, while nothing is wrong.
 
 Then if a storm does hit, you're calling about a known system and not explaining it for the first time.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

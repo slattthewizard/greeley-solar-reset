@@ -108,7 +108,7 @@ Try noting the time of each drop. Evening drops point toward a crowded network. 
 
 Don't open the inverter or gateway cover. Don't reset breakers over and over hoping for a different result. Don't assume the worst from one offline day. And don't ignore a long stretch of missing data, since you could be losing production without knowing it.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

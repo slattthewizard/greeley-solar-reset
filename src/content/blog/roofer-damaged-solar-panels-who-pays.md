@@ -84,7 +84,7 @@ The pricing here is not mysterious. A detach and reset generally runs $200 to $5
 
 The cheapest way to avoid this whole argument is boring and it works. Have the array detached and reset by a solar crew, on a written scope, with dated photos taken before the first shingle moves. A detach is usually a day and the reset is usually a day, so with trades that talk to each other your system is off for less than a week. Book the solar side first, then let the roofer schedule around it.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

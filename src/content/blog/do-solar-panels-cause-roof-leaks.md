@@ -96,7 +96,7 @@ That last one matters most. Asphalt shingles generally last 20 to 25 years. Pane
 
 A detach is typically one day and the reset one day, with the roof work in between, so downtime is usually under a week when the trades coordinate. We do this across [Greeley and the surrounding towns](/solar-detach-reset-greeley/). Book the solar crew when you book the roofer, not after the shingles are off.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

@@ -31,7 +31,7 @@ Plenty of panels keep producing after a crack. Some lose almost nothing at first
 
 The catch is the word "still." A cracked panel is a panel on a countdown clock. That crack breaks the weather seal, and northern Colorado weather is exactly the wrong place to test how long a broken seal holds up. Moisture creeps in, freezes, expands, and thaws, over and over. Corrosion starts on the cell contacts. Output slides month by month, and the failure modes that follow are the ones that involve heat and electricity, which is where "still works" stops being good enough.
 
-If you're looking at a cracked panel right now and you're not sure how bad it is, send us a photo. Call or text (970) 286-3417 and we'll give you a straight answer, usually the same day. If your panels cracked during a storm and you've got water getting in, our emergency line runs 24/7.
+If you're looking at a cracked panel right now and you're not sure how bad it is, send us a photo. Call or text (970) 286-3417 for a straight answer. If your panels cracked during a storm and you've got water getting in, call right away.
 
 ## Glass Cracks vs. Cell Cracks: What Actually Broke Matters
 
@@ -106,7 +106,7 @@ Keep it simple. Here's the order of operations we give every caller:
 
 One thing not to do: don't let anyone talk you into leaving obviously cracked panels in service to "save the claim money." You'd be trading a covered replacement today for an uncovered failure, and possibly a hazard, two years from now.
 
-Whether you've got one cracked panel or a whole array full of spiderwebs, we'll tell you what's actually damaged, what's worth claiming, and what it'll cost in writing. Call (970) 286-3417 or [request your free written estimate](/#contact). Estimates are free, we're licensed and insured, and if water is actively getting into your system, the emergency line answers around the clock.
+Whether you've got one cracked panel or a whole array full of spiderwebs, we'll tell you what's actually damaged, what's worth claiming, and what it'll cost in writing. Call (970) 286-3417 or [request your free written estimate](/#contact). Estimates are free, and if water is actively getting into your system, call right away.
 
 ## Frequently Asked Questions
 

@@ -99,7 +99,7 @@ Homeowners often assume the meter comes off and goes back on with the panels. It
 
 The meter belongs to the utility, it lives on an outside wall rather than on the roof, and a detach and reset doesn't touch it. Only the utility swaps a meter, on their own schedule and for their own reasons. If yours does get changed around the same time as your project, that decision came from the utility, not from the solar or roofing crew.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

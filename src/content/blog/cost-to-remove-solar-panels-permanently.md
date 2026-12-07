@@ -124,7 +124,7 @@ A typical residential removal takes one day. Larger systems, steep roofs, or com
 
 If a roofer is involved, coordinate the schedule so removal lands a day or two before tear-off. Panels sitting in a garage for three weeks while a roofing crew waits on materials is fine. A roofing crew standing on your driveway waiting for a solar crew that's booked out two weeks is not. In hail season around Weld and Larimer counties, both trades book up fast after a big storm, so call early.
 
-If storm damage is forcing your hand and there's active damage under the array, don't wait on a normal schedule. A leaking roof under solar panels gets worse quietly, because the panels hide the damage from view. That's what our 24/7 line is for.
+If storm damage is forcing your hand and there's active damage under the array, don't wait on a normal schedule. A leaking roof under solar panels gets worse quietly, because the panels hide the damage from view. That's why it's worth a call sooner rather than later.
 
 ## Frequently Asked Questions
 

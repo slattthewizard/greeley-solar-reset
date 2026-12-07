@@ -86,7 +86,7 @@ Don't repair anything permanent before you've documented it. Temporary steps to 
 
 We do the solar work and put the quote in writing. We don't file claims, we don't work for your carrier, and we won't tell you whether to file. If you want a number to compare against your deductible, call us at [(970) 286-3417](tel:+19702863417) and we'll come look at the array. If there's an active safety issue with a damaged system, [our emergency storm response](/emergency-solar-service-greeley/) is the faster route.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

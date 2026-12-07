@@ -108,7 +108,7 @@ Cash-only pricing, pressure to sign same-day, and refusal to name the licensed e
 
 And know where the line is for your own DIY instincts. Turning your system back on at the breaker after the crew leaves is fine if they've walked you through it. Getting on the roof to check mounts, opening the inverter, or touching DC wiring is not. Solar arrays carry live voltage whenever the sun is up, even when they're disconnected from the grid. If anything about the reinstall looks off, panels sitting unevenly, a monitoring app showing zeros, scorch marks or a burning smell near the inverter, stop and call a professional.
 
-We answer the emergency line 24/7 for storm-damage callouts at [(970) 286-3417](tel:+19702863417), and we'll come look at questionable work even if we didn't do it.
+For storm-damage callouts, call [(970) 286-3417](tel:+19702863417), and we'll come look at questionable work even if we didn't do it.
 
 ## Frequently Asked Questions
 

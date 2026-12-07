@@ -98,7 +98,7 @@ Some of it stays yours either way. Anything you add while the panels are down is
 
 If your reroof is not a claim at all, there is no supplement and no adjuster in the picture, just a straight quote for [solar detach and reset in Greeley](/solar-detach-reset-greeley/). Either way the document that starts everything is the same one. Ask for an itemized written quote with your panel count on it before your roofer picks a date.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

@@ -96,7 +96,7 @@ On a covered hail claim, the detach and reset is typically paid as a line item i
 
 If you're not sure which category your system falls in, or you want a written scope to send your provider for approval, call us and we'll walk through it. If it turns out the provider has to do the work, we'll tell you that too. New to all of this, start with [what a solar detach and reset actually involves](/blog/what-is-solar-detach-and-reset/).
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

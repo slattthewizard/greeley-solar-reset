@@ -132,7 +132,7 @@ If any of these describe you, it's time to pick up the phone rather than keep re
 
 - Your roofer has given you a start date inside the next two weeks and your panels are still on the roof.
 - Your panels are already off, sitting in a garage, and nobody's given you a reset date.
-- You've had storm damage and panels are loose, cracked, or hanging. That's not a scheduling question, that's a safety issue, and it's what our [emergency solar service](/emergency-solar-service-greeley/) line exists for, 24/7.
+- You've had storm damage and panels are loose, cracked, or hanging. That's not a scheduling question, that's a safety issue, and it's what our [emergency solar service](/emergency-solar-service-greeley/) page is for.
 - Your system's been reset but production looks wrong or the inverter's throwing errors.
 
 And a quick safety note, because it bears repeating: never disconnect, move, or reconnect solar panels yourself, and don't let a general roofing crew do it either. Live DC voltage, roof heights, and 40-pound glass sheets are a bad combination for anyone without the right training and equipment.

@@ -106,7 +106,7 @@ It also means a failing seal gets tested often. A mount that holds in July may w
 
 If you're also seeing production drops along with the dampness, check whether something is wrong with the panels themselves. A cracked panel can let moisture in, which we cover in [does a cracked solar panel still work](/blog/cracked-solar-panel-still-work/).
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

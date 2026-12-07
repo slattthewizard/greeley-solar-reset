@@ -80,7 +80,7 @@ So a Class 4 roof and a hail-tested panel are rated by different standards, and 
 
 If a storm just went through and you're not sure what your array took, call us at [(970) 286-3417](tel:+19702863417). We'll tell you straight whether an inspection makes sense, and we'll put the findings and any repair quote in writing.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

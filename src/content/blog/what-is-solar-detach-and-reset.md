@@ -17,7 +17,7 @@ faq:
   - question: "Will a detach and reset void my solar warranty?"
     answer: "Done properly by qualified solar technicians, no. Most manufacturer warranties stay intact when removal and reinstallation follow the installation manual, with correct torque specs and approved mounting hardware. The real warranty risk comes from letting an unlicensed crew handle the panels, which can void coverage on both the equipment and the workmanship."
   - question: "Can I leave the panels off and reinstall them later?"
-    answer: "You can, but plan for storage and downtime costs. Panels need to be stored upright, protected, and dry, and every month offline is production you're paying the utility for instead. If you're thinking about leaving them off permanently, that's a removal job with different steps, including closing out your net metering agreement with the utility. --- Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call (970) 286-3417 or request an estimate."
+    answer: "You can, but plan for storage and downtime costs. Panels need to be stored upright, protected, and dry, and every month offline is production you're paying the utility for instead. If you're thinking about leaving them off permanently, that's a removal job with different steps, including closing out your net metering agreement with the utility. --- Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call (970) 286-3417 or request an estimate."
 ---
 Your roofer just called with good news and bad news. The good news: your hail claim got approved and the crew can start next Thursday. The bad news: somebody has to get those 22 solar panels off your roof first, and it's not going to be them.
 
@@ -112,7 +112,7 @@ Total solar downtime is typically under a week when the coordination is done rig
 
 The scheduling trap to avoid: booking the roofer first and calling solar companies the week of tear-off. That's how homeowners end up with a roofing crew standing around, or worse, a crew that decides to move the panels themselves. Loop in your solar crew the same week you sign the roofing contract, and give both companies each other's contact info. We talk to roofers directly all the time. It makes everything smoother.
 
-And if a storm just hit and you've got exposed decking or a panel hanging loose, don't wait on a schedule at all. Our emergency line runs 24/7 for storm-damage callouts: [(970) 286-3417](tel:+19702863417).
+And if a storm just hit and you've got exposed decking or a panel hanging loose, don't wait on a schedule at all. For storm-damage callouts, call [(970) 286-3417](tel:+19702863417).
 
 ## When to Stop DIY-ing and Pick Up the Phone
 
@@ -149,4 +149,4 @@ You can, but plan for storage and downtime costs. Panels need to be stored uprig
 
 ---
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*

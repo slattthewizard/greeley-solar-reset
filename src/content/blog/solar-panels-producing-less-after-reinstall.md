@@ -107,7 +107,7 @@ Call a professional when:
 
 If the company that did your reset is responsive, start with them, since reconnection errors should be on their warranty. If they're not calling you back, or a roofer's sub did the work and has moved on, that's where we come in. Our [detach and reset service in Greeley](/solar-detach-reset-greeley/) includes post-reset production verification, and we take diagnostic-only calls on systems other companies reinstalled. If you're not sure what a proper detach and reset should have included in the first place, our overview of [what solar detach and reset actually involves](/blog/what-is-solar-detach-and-reset/) is a useful yardstick.
 
-One phone call gets you a straight answer and a free written estimate. Call [(970) 286-3417](tel:+19702863417), or if it's after hours and something smells hot or looks scorched, use the same number, since our emergency line runs 24/7 for storm and safety callouts.
+One phone call gets you a straight answer and a free written estimate. Call [(970) 286-3417](tel:+19702863417). If something smells hot or looks scorched, shut the system down first: our guide on [how to shut off solar after a storm](/blog/how-to-shut-off-solar-after-storm/) walks through it.
 
 ## How to Protect Yourself on the Next Reinstall
 

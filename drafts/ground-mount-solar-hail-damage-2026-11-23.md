@@ -75,7 +75,7 @@ Call if any glass is cracked, if any frame is bent, if racking has shifted, or i
 
 We handle inspection and repair for arrays across Greeley, Eaton, and rural Weld and Larimer counties. For the full service, see [solar hail damage inspection and repair](/solar-hail-damage-greeley/). If you're in Eaton, our [Eaton detach and reset page](/solar-detach-reset-eaton/) has the local details. A storm-damage emergency callout adds $150 to $300 to the job.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

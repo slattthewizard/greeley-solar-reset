@@ -82,7 +82,7 @@ Ask yourself two questions. First, can the other trade reach the work without to
 
 If you're unsure, a short visit from us before the other trade starts is cheap compared to a cracked panel or a leak. We're a solar detach and reset contractor, not a roofer or a gutter company, so we'll tell you honestly whether the array needs to move.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

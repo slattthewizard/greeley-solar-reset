@@ -111,7 +111,7 @@ Put together, a reroof with a battery usually goes something like this:
 
 None of this is complicated. It just needs to happen in order, and it needs somebody to have asked the question before the crew showed up. For a Greeley-area home, the full service is on our page for [solar detach and reset in Greeley](/solar-detach-reset-greeley/).
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

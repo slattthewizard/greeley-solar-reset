@@ -117,7 +117,7 @@ Pressure to skip the commissioning test. "It'll come back on by itself" is not a
 
 If you want the solar half quoted properly, ask for a written [detach and reset estimate in Greeley](/solar-detach-reset-greeley/) with the panel count on it, then hand a copy to your roofer the day you book the tear-off.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

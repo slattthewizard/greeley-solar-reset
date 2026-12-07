@@ -114,7 +114,7 @@ The roof is what protects the house. The array on top of it is a second system w
 
 If you'd rather not have a conversation with a squirrel about where it lives every spring, the time to plan for it is before the panels go back on. For the bigger picture of what else a reroof can reveal, the post on [roof leaks under solar panels](/blog/roof-leak-under-solar-panels/) is a useful read.
 
-*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Licensed and insured. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
+*Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call [(970) 286-3417](tel:+19702863417) or [request an estimate](/#contact).*
 
 ## FAQ
 

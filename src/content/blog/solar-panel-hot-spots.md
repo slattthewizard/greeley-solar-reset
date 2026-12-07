@@ -117,7 +117,7 @@ You can and should watch your monitoring app monthly and screenshot anything odd
 
 Stop there. Don't get on the roof, because hail damaged shingles are slippery and a panel with a hot spot can have compromised wiring. Don't open junction boxes or disconnect connectors, because a residential string can run over 400 volts DC in full sun, and DC arcs don't self extinguish the way household AC does. Don't pry at a browned backsheet to look underneath. And don't run a panel with visible scorching while you wait for a convenient appointment, because that's how electrical fires start. Shut the system down at the disconnect and make the call.
 
-We handle thermal scans, hot spot documentation for claims, panel swaps, and full [detach and reset for reroofs](/solar-detach-reset-greeley/) across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, and Fort Lupton. If a storm just hit and something on your array looks or smells wrong, our emergency line answers around the clock at [(970) 286-3417](tel:+19702863417). For everything else, [send us the details](/#contact) and we'll get you a free written estimate.
+We handle thermal scans, hot spot documentation for claims, panel swaps, and full [detach and reset for reroofs](/solar-detach-reset-greeley/) across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, and Fort Lupton. If a storm just hit and something on your array looks or smells wrong, call [(970) 286-3417](tel:+19702863417). For everything else, [send us the details](/#contact) and we'll get you a free written estimate.
 
 ## Frequently Asked Questions
 

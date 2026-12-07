@@ -25,7 +25,7 @@ You can't see the flashing. You can't reach the mounts. And most roofers won't t
 
 Here's the good news. These leaks are almost always fixable, the cause is usually one of a handful of known failure points, and if hail started the problem, your insurance claim probably covers more of the bill than you think. Let's walk through what's actually happening up there and what it takes to fix it right.
 
-If water is actively coming in right now, don't wait on a blog post. Call our 24/7 line at [(970) 286-3417](tel:+19702863417) and we'll talk you through stopping the damage today.
+If water is actively coming in right now, don't wait on a blog post. Call [(970) 286-3417](tel:+19702863417) and we'll talk you through stopping the damage today.
 
 ## Why Roof Leaks Under Solar Panels Hide for Months
 

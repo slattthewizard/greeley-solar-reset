@@ -123,7 +123,7 @@ Fair is fair, so here's the other side of the ledger.
 
 None of this changes the headline. On a legitimate hail claim, which is most of the reroofs happening in Weld and Larimer counties in any given year, the solar removal and reinstallation belongs in your scope, and carriers pay it when it's documented.
 
-If you're staring at a scope right now trying to figure out what's missing, call us at [(970) 286-3417](tel:+19702863417). We answer, we're local, and the estimate is free and in writing. If a storm just hit and your system is throwing errors or your roof is open, our emergency line runs 24/7.
+If you're staring at a scope right now trying to figure out what's missing, call us at [(970) 286-3417](tel:+19702863417). We answer, we're local, and the estimate is free and in writing. If a storm just hit and your system is throwing errors or your roof is open, call right away.
 
 ## Frequently Asked Questions
 

@@ -120,6 +120,8 @@ Our [solar hail damage service](/solar-hail-damage-greeley/) covers the full seq
 
 The short version of this whole article: trust your production data over your eyeballs, document everything the week of the storm, stay off the roof, and get a written inspection before the adjuster writes the scope. Hail damage that's caught early is an insurance claim. Hail damage that's caught late is your money.
 
+Hail isn't the only storm risk. Our guide to [wind damage on solar panels](/blog/wind-damage-solar-panels/) covers loose racking and lifted panels, and [how to shut off solar safely after a storm](/blog/how-to-shut-off-solar-after-storm/) explains what you can do from the ground before anyone goes up.
+
 ## Frequently Asked Questions
 
 ### Can hail damage solar panels without cracking the glass?

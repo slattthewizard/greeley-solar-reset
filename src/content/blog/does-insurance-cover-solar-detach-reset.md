@@ -125,6 +125,8 @@ None of this changes the headline. On a legitimate hail claim, which is most of 
 
 If you're staring at a scope right now trying to figure out what's missing, call us at [(970) 286-3417](tel:+19702863417). We answer, we're local, and the estimate is free and in writing. If a storm just hit and your system is throwing errors or your roof is open, call right away.
 
+If your adjuster's scope came back with nothing for the solar side, our guide on [what to do when the insurance adjuster missed detach and reset](/blog/insurance-adjuster-missed-detach-reset/) walks through the supplement step by step. And if only the panels took hail, not the roof, read [whether to file a hail claim for solar panels only](/blog/hail-claim-solar-panels-only/) before you call your carrier.
+
 ## Frequently Asked Questions
 
 ### Does homeowners insurance cover solar panel removal if I'm replacing my roof due to age?

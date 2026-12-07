@@ -126,6 +126,8 @@ If a roofer is involved, coordinate the schedule so removal lands a day or two b
 
 If storm damage is forcing your hand and there's active damage under the array, don't wait on a normal schedule. A leaking roof under solar panels gets worse quietly, because the panels hide the damage from view. That's why it's worth a call sooner rather than later.
 
+If the panels are coming off for good, see [where to dispose of old solar panels in Colorado](/blog/solar-panel-disposal-colorado/). If the installer who put them in is gone, [what still works when your solar installer is out of business](/blog/solar-installer-out-of-business/) covers warranties and monitoring. And if you're removing them ahead of a sale, read [selling a house with owned solar](/blog/selling-house-with-owned-solar/) first, because a working array often helps the listing.
+
 ## Frequently Asked Questions
 
 ### How much does it cost to remove solar panels permanently?

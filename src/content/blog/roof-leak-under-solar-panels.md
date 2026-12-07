@@ -119,6 +119,8 @@ When the repair needs panels lifted, use a crew that handles solar detach and re
 
 Get it looked at before the next storm hits. Call [(970) 286-3417](tel:+19702863417) or [request your free written estimate](/#contact), and we'll give you a straight answer on what's leaking, what it'll cost, and whether insurance should be picking up part of the tab.
 
+Two related guides: [repairing a roof leak without removing the solar panels](/blog/roof-repair-without-removing-solar-panels/) covers when a targeted fix is enough, and [condensation under solar panels vs. a real roof leak](/blog/condensation-under-solar-panels/) helps you rule out the false alarm first.
+
 ## Frequently Asked Questions
 
 ### Do solar panels cause roof leaks?

@@ -17,7 +17,7 @@ faq:
   - question: "Will a detach and reset void my solar warranty?"
     answer: "Done properly by qualified solar technicians, no. Most manufacturer warranties stay intact when removal and reinstallation follow the installation manual, with correct torque specs and approved mounting hardware. The real warranty risk comes from letting an unlicensed crew handle the panels, which can void coverage on both the equipment and the workmanship."
   - question: "Can I leave the panels off and reinstall them later?"
-    answer: "You can, but plan for storage and downtime costs. Panels need to be stored upright, protected, and dry, and every month offline is production you're paying the utility for instead. If you're thinking about leaving them off permanently, that's a removal job with different steps, including closing out your net metering agreement with the utility. --- Greeley Solar Reset provides solar detach and reset, panel removal, and storm-damage service across Greeley, Evans, Windsor, Johnstown, Eaton, Firestone, Fort Lupton, and the rest of Weld and Larimer counties. Free written estimates. Call (970) 286-3417 or request an estimate."
+    answer: "You can, but plan for storage and downtime costs. Panels need to be stored upright, protected, and dry, and every month offline is production you're paying the utility for instead. If you're thinking about leaving them off permanently, that's a removal job with different steps, including closing out your net metering agreement with the utility."
 ---
 Your roofer just called with good news and bad news. The good news: your hail claim got approved and the crew can start next Thursday. The bad news: somebody has to get those 22 solar panels off your roof first, and it's not going to be them.
 
@@ -128,6 +128,8 @@ Call a professional when any of these are true:
 - An adjuster is coming and you want the array documented before the roof scope is written.
 
 That's the whole list. Everything on it is a phone call, not a ladder trip.
+
+Common follow-up questions have their own guides: [does detach and reset void your solar warranty](/blog/does-detach-reset-void-solar-warranty/), [what happens to a solar battery during roof replacement](/blog/solar-battery-during-roof-replacement/), and [whether you need a permit to reinstall solar after a new roof](/blog/solar-permit-after-roof-replacement/).
 
 ## Frequently Asked Questions
 

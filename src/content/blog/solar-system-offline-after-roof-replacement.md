@@ -119,6 +119,8 @@ If you're reading this before the roof work starts, you're in the best position.
 
 The whole detach and reset process, done right, has recommissioning built into the final step. If you want to see what that looks like start to finish, our walkthrough of [what solar detach and reset actually involves](/blog/what-is-solar-detach-and-reset/) lays out each stage.
 
+This guide is about a system that went dark right after a reroof. If your monitoring drops offline on and off with no roof work involved, that's usually a Wi-Fi or gateway problem rather than wiring, and our guide on [a solar system that keeps going offline](/blog/solar-monitoring-keeps-going-offline/) covers it. Once you're back online, check [what changes with net metering after a reinstall](/blog/net-metering-after-solar-reinstall/) so the utility side is squared away too.
+
 ## Frequently Asked Questions
 
 ### How long should I wait before worrying about my solar system being offline after a reroof?

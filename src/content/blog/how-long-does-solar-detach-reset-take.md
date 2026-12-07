@@ -139,6 +139,8 @@ And a quick safety note, because it bears repeating: never disconnect, move, or 
 
 The full start-to-finish answer, one more time: about two working days of actual solar work, wrapped inside a two-to-six-week process that gets a lot shorter when one company coordinates it. If you want that version, [reach out for a free written estimate](/#contact) or call (970) 286-3417 and we'll line your dates up with your roofer this week. You can also read more about [what a solar detach and reset actually includes](/solar-detach-reset-greeley/) on our main service page.
 
+Two things worth adding while the array is off anyway: a [critter guard around the panel edges](/blog/solar-panel-critter-guard/), and, if you have a Tesla system, a look at [Tesla solar panel removal costs](/blog/tesla-solar-panel-removal-cost/), which run a little differently.
+
 ## Frequently Asked Questions
 
 ### Can solar panels be detached and reset in the same week as my reroof?

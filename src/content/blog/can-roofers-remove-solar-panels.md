@@ -111,7 +111,7 @@ You don't need to become a project manager. You need to make three phone calls i
 
 A few honest safety notes. Don't try to disconnect or move panels yourself. Even with the inverter off, DC wiring from the panels can stay live in daylight, and a 40-pound panel on a steep, hail-slicked roof is a fall risk before you factor in the electricity. And if a storm has left panels loose, dangling, or shattered, stay off the roof entirely and treat it as an emergency callout.
 
-Reroofing this month? Call [(970) 286-3417](tel:+19702863417), day or night for storm damage, or [request a free written estimate](/#contact). We'll coordinate directly with your roofer so your panels come off on time, go back on right, and get tested before we leave the driveway.
+Reroofing this month? Call [(970) 286-3417](tel:+19702863417), or [request a free written estimate](/#contact). We'll coordinate directly with your roofer so your panels come off on time, go back on right, and get tested before we leave the driveway.
 
 ## Frequently Asked Questions
 
